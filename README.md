@@ -16,6 +16,7 @@
 [![palette](https://img.shields.io/badge/colours-ddlc--palette-FF80C0?style=flat)](https://github.com/rokokol/ddlc-palette)
 [![license](https://img.shields.io/badge/code-MIT-3DA639?style=flat)](LICENSE)
 [![assets](https://img.shields.io/badge/assets-Team_Salvato-FF80C0?style=flat)](ASSETS.md)
+[![deviations](https://img.shields.io/badge/docs-deviations-555?style=flat)](DEVIATIONS.md)
 [![build](https://github.com/rokokol/ddlc-sddm-theme/actions/workflows/build.yml/badge.svg)](https://github.com/rokokol/ddlc-sddm-theme/actions/workflows/build.yml)
 [![debian](https://github.com/rokokol/ddlc-sddm-theme/actions/workflows/distro-debian.yml/badge.svg)](https://github.com/rokokol/ddlc-sddm-theme/actions/workflows/distro-debian.yml)
 [![ubuntu](https://github.com/rokokol/ddlc-sddm-theme/actions/workflows/distro-ubuntu.yml/badge.svg)](https://github.com/rokokol/ddlc-sddm-theme/actions/workflows/distro-ubuntu.yml)
