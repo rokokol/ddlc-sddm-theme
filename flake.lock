@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797285716,
-        "narHash": "sha256-vTOkSlE9fM22Sf8VS7AXYt2BPYJIyXLX5OjDfhuX9ag=",
+        "lastModified": 1797856975,
+        "narHash": "sha256-6VtaiUBmM+XaiTsioZGAcKTEdoylVRqXf7RiFcCzGUc=",
         "owner": "rokokol",
         "repo": "ddlc-palette",
-        "rev": "788f2819ed42edaba2221f8b9ff72bd1170bc02f",
+        "rev": "2bc6b1298fa588aec4383215c4ef611e840b8a30",
         "type": "github"
       },
       "original": {
@@ -30,11 +30,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796669421,
-        "narHash": "sha256-hoIvgb89t1xWb1892tXtkVmZJQNpd5tAziODi1Dux34=",
+        "lastModified": 1797701357,
+        "narHash": "sha256-Amz4+1eNZkyFMbOBrBXxy/kttmpZNJ6ThVAvFGLzcpg=",
         "owner": "rokokol",
         "repo": "ddlc-themes",
-        "rev": "ee8f7d28f61ee1c3391c96e115cf109643b0b9a0",
+        "rev": "9acefa563310a4267fab42b09992b2565c8394e4",
         "type": "github"
       },
       "original": {
@@ -45,11 +45,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796840808,
-        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "type": "github"
       },
       "original": {
